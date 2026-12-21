@@ -1,0 +1,6 @@
+numpy>=1.24
+Pillow>=9.0
+pygame-ce>=2.4
+moderngl>=5.8
+# optional, only for rendering an MP4 with --render:
+# imageio-ffmpeg>=0.4
